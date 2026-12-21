@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>MyKart - Your Cart</title>
+
+  <link rel="stylesheet" href="style.css?v=4">
+</head>
+<body>
+
+  <!-- 1. HEADER -->
+  <header>
+    <a href="index.html" class="logo">MyKart</a>
+
+    <form class="search-form" role="search" action="index.html" method="get">
+      <input type="search" name="q" placeholder="Search for Products, Brands and More">
+      <button type="submit">Search</button>
+    </form>
+
+    <nav aria-label="Main Menu">
+      <a href="index.html">Home</a>
+      <a href="cart.html" aria-current="page">🛒 Cart (0)</a>
+    </nav>
+  </header>
+
+  <!-- 2. MAIN CART CONTENT -->
+  <main class="cart-page">
+    <div class="cart-header">
+      <h1>My Shopping Cart</h1>
+      <a href="index.html" class="back-link">&larr; Continue Shopping</a>
+    </div>
+
+    <!-- Left: Cart Items List -->
+    <section id="cart-items" aria-label="Cart Items">
+      <!-- cart.js yahan items dikhayega -->
+    </section>
+
+    <!-- Right: Price Summary -->
+    <aside id="cart-summary" aria-label="Price Details">
+      <h2>Price Details</h2>
+      <div class="summary-row">
+        <span>Items (<span id="summary-count">0</span>)</span>
+        <span id="summary-subtotal">₹0</span>
+      </div>
+      <div class="summary-row">
+        <span>Delivery Charges</span>
+        <span class="free-text">FREE</span>
+      </div>
+      <div class="summary-row summary-total">
+        <span>Total Amount</span>
+        <span id="summary-total">₹0</span>
+      </div>
+
+      <div class="customer-fields">
+        <label for="customer-name">Your Name</label>
+        <input type="text" id="customer-name" placeholder="Apna naam likho (optional)">
+
+        <label for="customer-phone">Mobile Number</label>
+        <input type="tel" id="customer-phone" placeholder="Apna mobile number (optional)">
+
+        <label for="customer-address">Delivery Address</label>
+        <textarea id="customer-address" rows="2" placeholder="Poora address likho (optional)"></textarea>
+      </div>
+
+      <p id="order-error" class="order-error" role="alert" hidden></p>
+      <button type="button" id="place-order-btn" class="btn-primary">Place Order on WhatsApp</button>
+      <button type="button" id="clear-cart-btn" class="btn-secondary">Clear Cart</button>
+    </aside>
+  </main>
+
+  <!-- 3. FOOTER -->
+  <footer>
+    <section>
+      <h3>About</h3>
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="index.html#fashion">Fashion</a></li>
+      </ul>
+    </section>
+
+    <section>
+      <h3>Help</h3>
+      <ul>
+        <li><a href="#">Payments</a></li>
+        <li><a href="#">Shipping</a></li>
+        <li><a href="#">Returns</a></li>
+      </ul>
+    </section>
+
+    <p>&copy; 2026 MyKart. Learning Project.</p>
+  </footer>
+
+  <script src="cart.js?v=4" defer></script>
+</body>
+</html>

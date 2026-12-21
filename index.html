@@ -1,0 +1,612 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>MyKart - Online Shopping</title>
+
+  <!-- CSS file jodne ke liye -->
+  <link rel="stylesheet" href="style.css?v=4">
+</head>
+<body>
+
+  <!-- 1. HEADER: Website ka upar wala blue bar -->
+  <header>
+    <!-- Brand Logo -->
+    <a href="#" class="logo">MyKart </a>
+
+    <!-- Search Bar -->
+    <form class="search-form" role="search">
+      <input type="search" placeholder="Search for Products, Brands and More"> 
+      <button type="submit">Search</button>
+    </form>
+
+    <!-- Navigation Links -->
+    <nav aria-label="Main Menu">
+      <a href="#login">Login</a>
+      <a href="#seller">Become a Seller</a>
+      <a href="cart.html">🛒 Cart (0)</a>
+    </nav>
+  </header>
+
+  <!-- 2. MAIN: Beech ka saara main content -->
+  <main>
+
+    <!-- Categories Section -->
+    <section id="categories" aria-label="Product Categories">
+      <h2>Categories</h2>
+      <ul>
+        <li><a href="#mobiles">Mobiles</a></li>
+        <li><a href="#fashion">Fashion</a></li>
+        <li><a href="#electronics">Electronics</a></li>
+        <li><a href="#home">Home &amp; Furniture</a></li>
+        <li><a href="#grocery">Grocery</a></li>
+        <li><a href="#beauty">Beauty</a></li>
+      </ul>
+    </section>
+
+    <!-- Hero Banner Section -->
+    <section id="banner">
+      <div class="banner-text">
+        <h1>Big Saving Days!</h1>
+        <p>Top offers on Mobiles, Electronics &amp; Fashion.</p>
+        <a href="#products">Shop Now</a>
+      </div>
+      <img id="banner-cat" class="banner-photo" src="images/cat.svg" alt="Random cute cat" title="Click for a new cat!">
+    </section>
+
+    <!-- Sidebar Filters (ASIDE) -->
+    <aside id="filters" aria-label="Filters">
+      <h2>Filters</h2>
+      <p>Price, Brand aur Rating filters yahan aayenge.</p>
+    </aside>
+
+    <!-- Products Section -->
+    <section id="products">
+      <h2>Best Deals</h2>
+
+      <!-- Ek Product Card = ARTICLE -->
+      <article class="product-card">
+        <figure>
+          <img src="images/phone.jpg" alt="Smart Phone 5G">
+          <figcaption>Sample Smartphone</figcaption>
+        </figure>
+        <h3>Smart Phone 5G</h3>
+        <p class="price">₹14,999</p>
+        <p class="rating">★ 4.4</p>
+        <div class="qty-box">
+          <button type="button" class="minus" disabled>−</button>
+          <span class="qty-num">0</span>
+          <button type="button" class="plus">+</button>
+        </div>
+      </article>
+
+      <article class="product-card">
+        <figure>
+          <img src="images/headphones.jpg" alt="Wireless Headphones">
+          <figcaption>Sample Headphones</figcaption>
+        </figure>
+        <h3>Wireless Headphones</h3>
+        <p class="price">₹1,999</p>
+        <p class="rating">★ 4.2</p>
+        <div class="qty-box">
+          <button type="button" class="minus" disabled>−</button>
+          <span class="qty-num">0</span>
+          <button type="button" class="plus">+</button>
+        </div>
+      </article>
+
+      <article class="product-card">
+        <figure>
+          <img src="images/watch.jpg" alt="Smart Watch Pro">
+          <figcaption>Sample Watch</figcaption>
+        </figure>
+        <h3>Smart Watch Pro</h3>
+        <p class="price">₹2,499</p>
+        <p class="rating">★ 4.5</p>
+        <div class="qty-box">
+          <button type="button" class="minus" disabled>−</button>
+          <span class="qty-num">0</span>
+          <button type="button" class="plus">+</button>
+        </div>
+
+ </article>
+    </section>
+
+    <!-- Fashion Section (8 Cards) -->
+    <section id="fashion" aria-label="Fashion Collection">
+      <h2>Fashion Collection</h2>
+
+      <article class="product-card" data-category="fashion">
+        <figure>
+          <img src="images/tshirt.jpg" alt="Oversized Cotton T-Shirt">
+          <figcaption>👕 Cotton T-Shirt</figcaption>
+        </figure>
+        <h3>Oversized Cotton T-Shirt</h3>
+        <p class="price">₹499</p>
+        <p class="rating">★ 4.3</p>
+        <div class="qty-box">
+          <button type="button" class="minus" disabled>−</button>
+          <span class="qty-num">0</span>
+          <button type="button" class="plus">+</button>
+        </div>
+      </article>
+
+      <article class="product-card" data-category="fashion">
+        <figure>
+          <img src="images/jeans.jpg"  alt="Slim Fit Denim Jeans">
+          <figcaption>👖 Denim Jeans</figcaption>
+        </figure>
+        <h3>Slim Fit Denim Jeans</h3>
+        <p class="price">₹1,299</p>
+        <p class="rating">★ 4.4</p>
+        <div class="qty-box">
+          <button type="button" class="minus" disabled>−</button>
+          <span class="qty-num">0</span>
+          <button type="button" class="plus">+</button>
+        </div>
+      </article>
+
+      <article class="product-card" data-category="fashion">
+        <figure>
+          <img src="images/sneakers.jpg" alt="Casual Sneakers">
+          <figcaption>👟 Sneakers</figcaption>
+        </figure>
+        <h3>Casual Sneakers</h3>
+        <p class="price">₹1,499</p>
+        <p class="rating">★ 4.5</p>
+        <div class="qty-box">
+          <button type="button" class="minus" disabled>−</button>
+          <span class="qty-num">0</span>
+          <button type="button" class="plus">+</button>
+        </div>
+      </article>
+
+      <article class="product-card" data-category="fashion">
+        <figure>
+          <img src="images/kurti.jpg" alt="Floral Print Kurti">
+          <figcaption>👗 Floral Kurti</figcaption>
+        </figure>
+        <h3>Floral Print Kurti</h3>
+        <p class="price">₹799</p>
+        <p class="rating">★ 4.6</p>
+        <div class="qty-box">
+          <button type="button" class="minus" disabled>−</button>
+          <span class="qty-num">0</span>
+          <button type="button" class="plus">+</button>
+        </div>
+      </article>
+
+      <article class="product-card" data-category="fashion">
+        <figure>
+          <img src="images/shirt.jpg" alt="Checked Casual Shirt">
+          <figcaption>👔 Casual Shirt</figcaption>
+        </figure>
+        <h3>Checked Casual Shirt</h3>
+        <p class="price">₹699</p>
+        <p class="rating">★ 4.2</p>
+        <div class="qty-box">
+          <button type="button" class="minus" disabled>−</button>
+          <span class="qty-num">0</span>
+          <button type="button" class="plus">+</button>
+        </div>
+      </article>
+
+      <article class="product-card" data-category="fashion">
+        <figure>
+          <img src="images/hoodie.jpg" alt="Fleece Winter Hoodie">
+          <figcaption>🧥 Winter Hoodie</figcaption>
+        </figure>
+        <h3>Fleece Winter Hoodie</h3>
+        <p class="price">₹999</p>
+        <p class="rating">★ 4.5</p>
+        <div class="qty-box">
+          <button type="button" class="minus" disabled>−</button>
+          <span class="qty-num">0</span>
+          <button type="button" class="plus">+</button>
+        </div>
+      </article>
+
+      <article class="product-card" data-category="fashion">
+        <figure>
+          <img src="images/sunglasses.jpg" alt="Polarized Sunglasses">
+          <figcaption>🕶️ Sunglasses</figcaption>
+        </figure>
+        <h3>Polarized Sunglasses</h3>
+        <p class="price">₹549</p>
+        <p class="rating">★ 4.1</p>
+        <div class="qty-box">
+          <button type="button" class="minus" disabled>−</button>
+          <span class="qty-num">0</span>
+          <button type="button" class="plus">+</button>
+        </div>
+      </article>
+
+      <article class="product-card" data-category="fashion">
+        <figure>
+          <img src="images/wallet.jpg" alt="Classic Leather Wallet">
+          <figcaption>👛 Leather Wallet</figcaption>
+        </figure>
+        <h3>Classic Leather Wallet</h3>
+        <p class="price">₹399</p>
+        <p class="rating">★ 4.4</p>
+        <div class="qty-box">
+          <button type="button" class="minus" disabled>−</button>
+          <span class="qty-num">0</span>
+          <button type="button" class="plus">+</button>
+        </div>
+      </article>
+    </section>
+
+    <!-- Mobiles Section (3 Cards with Real Photos) -->
+    <section id="mobiles" aria-label="Mobiles">
+      <h2>Mobiles</h2>
+
+      <article class="product-card" data-category="mobiles">
+        <figure>
+          <img src="images/mobile-pro.jpg" alt="Nova X5 Pro 5G">
+          <figcaption>Nova X5 Pro 5G</figcaption>
+        </figure>
+        <h3>Nova X5 Pro 5G</h3>
+        <p class="price">₹24,999</p>
+        <p class="rating">★ 4.6</p>
+        <div class="qty-box">
+          <button type="button" class="minus" disabled>−</button>
+          <span class="qty-num">0</span>
+          <button type="button" class="plus">+</button>
+        </div>
+      </article>
+
+      <article class="product-card" data-category="mobiles">
+        <figure>
+          <img src="images/mobile-budget.jpg" alt="Bolt Lite 5G">
+          <figcaption>Bolt Lite 5G</figcaption>
+        </figure>
+        <h3>Bolt Lite 5G</h3>
+        <p class="price">₹11,499</p>
+        <p class="rating">★ 4.3</p>
+        <div class="qty-box">
+          <button type="button" class="minus" disabled>−</button>
+          <span class="qty-num">0</span>
+          <button type="button" class="plus">+</button>
+        </div>
+      </article>
+
+      <article class="product-card" data-category="mobiles">
+        <figure>
+          <img src="images/phone.jpg" alt="Aero 5G Classic">
+          <figcaption>Aero 5G Classic</figcaption>
+        </figure>
+        <h3>Aero 5G Classic</h3>
+        <p class="price">₹14,999</p>
+        <p class="rating">★ 4.4</p>
+        <div class="qty-box">
+          <button type="button" class="minus" disabled>−</button>
+          <span class="qty-num">0</span>
+          <button type="button" class="plus">+</button>
+        </div>
+      </article>
+    </section>
+
+    <!-- Electronics Section (4 Cards) -->
+    <section id="electronics" aria-label="Electronics">
+      <h2>Electronics</h2>
+
+      <article class="product-card" data-category="electronics">
+        <figure>
+          <img src="images/laptop.svg" alt="Ultrabook Laptop 14">
+          <figcaption>Ultrabook Laptop 14"</figcaption>
+        </figure>
+        <h3>Ultrabook Laptop 14"</h3>
+        <p class="price">₹44,999</p>
+        <p class="rating">★ 4.5</p>
+        <div class="qty-box">
+          <button type="button" class="minus" disabled>−</button>
+          <span class="qty-num">0</span>
+          <button type="button" class="plus">+</button>
+        </div>
+      </article>
+
+      <article class="product-card" data-category="electronics">
+        <figure>
+          <img src="images/headphones.jpg" alt="Studio Wireless Headphones">
+          <figcaption>Studio Headphones</figcaption>
+        </figure>
+        <h3>Studio Wireless Headphones</h3>
+        <p class="price">₹1,999</p>
+        <p class="rating">★ 4.2</p>
+        <div class="qty-box">
+          <button type="button" class="minus" disabled>−</button>
+          <span class="qty-num">0</span>
+          <button type="button" class="plus">+</button>
+        </div>
+      </article>
+
+      <article class="product-card" data-category="electronics">
+        <figure>
+          <img src="images/speaker.svg" alt="Bluetooth Party Speaker">
+          <figcaption>Bluetooth Party Speaker</figcaption>
+        </figure>
+        <h3>Bluetooth Party Speaker</h3>
+        <p class="price">₹2,799</p>
+        <p class="rating">★ 4.4</p>
+        <div class="qty-box">
+          <button type="button" class="minus" disabled>−</button>
+          <span class="qty-num">0</span>
+          <button type="button" class="plus">+</button>
+        </div>
+      </article>
+
+      <article class="product-card" data-category="electronics">
+        <figure>
+          <img src="images/watch.jpg" alt="Smart Watch Pro Edition">
+          <figcaption>Smart Watch</figcaption>
+        </figure>
+        <h3>Smart Watch Pro Edition</h3>
+        <p class="price">₹2,499</p>
+        <p class="rating">★ 4.5</p>
+        <div class="qty-box">
+          <button type="button" class="minus" disabled>−</button>
+          <span class="qty-num">0</span>
+          <button type="button" class="plus">+</button>
+        </div>
+      </article>
+    </section>
+
+    <!-- Home & Furniture Section (4 Cards) -->
+    <section id="home" aria-label="Home and Furniture">
+      <h2>Home &amp; Furniture</h2>
+
+      <article class="product-card" data-category="home">
+        <figure>
+          <img src="images/chair.svg" alt="Ergonomic Study Chair">
+          <figcaption>Ergonomic Study Chair</figcaption>
+        </figure>
+        <h3>Ergonomic Study Chair</h3>
+        <p class="price">₹5,499</p>
+        <p class="rating">★ 4.4</p>
+        <div class="qty-box">
+          <button type="button" class="minus" disabled>−</button>
+          <span class="qty-num">0</span>
+          <button type="button" class="plus">+</button>
+        </div>
+      </article>
+
+      <article class="product-card" data-category="home">
+        <figure>
+          <img src="images/lamp.svg" alt="Modern Table Lamp">
+          <figcaption>Modern Table Lamp</figcaption>
+        </figure>
+        <h3>Modern Table Lamp</h3>
+        <p class="price">₹1,199</p>
+        <p class="rating">★ 4.3</p>
+        <div class="qty-box">
+          <button type="button" class="minus" disabled>−</button>
+          <span class="qty-num">0</span>
+          <button type="button" class="plus">+</button>
+        </div>
+      </article>
+
+      <article class="product-card" data-category="home">
+        <figure>
+          <img src="images/bedsheet.svg" alt="Cotton Double Bedsheet">
+          <figcaption>Cotton Double Bedsheet</figcaption>
+        </figure>
+        <h3>Cotton Double Bedsheet</h3>
+        <p class="price">₹899</p>
+        <p class="rating">★ 4.5</p>
+        <div class="qty-box">
+          <button type="button" class="minus" disabled>−</button>
+          <span class="qty-num">0</span>
+          <button type="button" class="plus">+</button>
+        </div>
+      </article>
+
+      <article class="product-card" data-category="home">
+        <figure>
+          <img src="images/cushion.svg" alt="Velvet Cushion Set">
+          <figcaption>Velvet Cushion Set</figcaption>
+        </figure>
+        <h3>Velvet Cushion Set</h3>
+        <p class="price">₹649</p>
+        <p class="rating">★ 4.2</p>
+        <div class="qty-box">
+          <button type="button" class="minus" disabled>−</button>
+          <span class="qty-num">0</span>
+          <button type="button" class="plus">+</button>
+        </div>
+      </article>
+    </section>
+
+    <!-- Grocery Section (4 Cards) -->
+    <section id="grocery" aria-label="Grocery">
+      <h2>Grocery</h2>
+
+      <article class="product-card" data-category="grocery">
+        <figure>
+          <img src="images/rice.svg" alt="Basmati Rice 5kg">
+          <figcaption>Basmati Rice 5kg</figcaption>
+        </figure>
+        <h3>Basmati Rice 5kg</h3>
+        <p class="price">₹599</p>
+        <p class="rating">★ 4.6</p>
+        <div class="qty-box">
+          <button type="button" class="minus" disabled>−</button>
+          <span class="qty-num">0</span>
+          <button type="button" class="plus">+</button>
+        </div>
+      </article>
+
+      <article class="product-card" data-category="grocery">
+        <figure>
+          <img src="images/oil.svg" alt="Cold-Pressed Olive Oil">
+          <figcaption>Cold-Pressed Olive Oil</figcaption>
+        </figure>
+        <h3>Cold-Pressed Olive Oil</h3>
+        <p class="price">₹799</p>
+        <p class="rating">★ 4.4</p>
+        <div class="qty-box">
+          <button type="button" class="minus" disabled>−</button>
+          <span class="qty-num">0</span>
+          <button type="button" class="plus">+</button>
+        </div>
+      </article>
+
+      <article class="product-card" data-category="grocery">
+        <figure>
+          <img src="images/almonds.svg" alt="California Almonds 500g">
+          <figcaption>California Almonds 500g</figcaption>
+        </figure>
+        <h3>California Almonds 500g</h3>
+        <p class="price">₹449</p>
+        <p class="rating">★ 4.5</p>
+        <div class="qty-box">
+          <button type="button" class="minus" disabled>−</button>
+          <span class="qty-num">0</span>
+          <button type="button" class="plus">+</button>
+        </div>
+      </article>
+
+      <article class="product-card" data-category="grocery">
+        <figure>
+          <img src="images/coffee.svg" alt="Instant Roast Coffee">
+          <figcaption>Instant Roast Coffee</figcaption>
+        </figure>
+        <h3>Instant Roast Coffee</h3>
+        <p class="price">₹349</p>
+        <p class="rating">★ 4.4</p>
+        <div class="qty-box">
+          <button type="button" class="minus" disabled>−</button>
+          <span class="qty-num">0</span>
+          <button type="button" class="plus">+</button>
+        </div>
+      </article>
+    </section>
+
+    <!-- Beauty Section (4 Cards) -->
+    <section id="beauty" aria-label="Beauty">
+      <h2>Beauty</h2>
+
+      <article class="product-card" data-category="beauty">
+        <figure>
+          <img src="images/serum.svg" alt="Vitamin C Face Serum">
+          <figcaption>Vitamin C Face Serum</figcaption>
+        </figure>
+        <h3>Vitamin C Face Serum</h3>
+        <p class="price">₹499</p>
+        <p class="rating">★ 4.5</p>
+        <div class="qty-box">
+          <button type="button" class="minus" disabled>−</button>
+          <span class="qty-num">0</span>
+          <button type="button" class="plus">+</button>
+        </div>
+      </article>
+
+      <article class="product-card" data-category="beauty">
+        <figure>
+          <img src="images/sunscreen.svg" alt="Matte Sunscreen SPF 50">
+          <figcaption>Matte Sunscreen SPF 50</figcaption>
+        </figure>
+        <h3>Matte Sunscreen SPF 50</h3>
+        <p class="price">₹399</p>
+        <p class="rating">★ 4.4</p>
+        <div class="qty-box">
+          <button type="button" class="minus" disabled>−</button>
+          <span class="qty-num">0</span>
+          <button type="button" class="plus">+</button>
+        </div>
+      </article>
+
+      <article class="product-card" data-category="beauty">
+        <figure>
+          <img src="images/perfume.svg" alt="Ocean Breeze Perfume">
+          <figcaption>Ocean Breeze Perfume</figcaption>
+        </figure>
+        <h3>Ocean Breeze Perfume</h3>
+        <p class="price">₹899</p>
+        <p class="rating">★ 4.3</p>
+        <div class="qty-box">
+          <button type="button" class="minus" disabled>−</button>
+          <span class="qty-num">0</span>
+          <button type="button" class="plus">+</button>
+        </div>
+      </article>
+
+      <article class="product-card" data-category="beauty">
+        <figure>
+          <img src="images/moisturizer.svg" alt="Hydrating Face Cream">
+          <figcaption>Hydrating Face Cream</figcaption>
+        </figure>
+        <h3>Hydrating Face Cream</h3>
+        <p class="price">₹349</p>
+        <p class="rating">★ 4.5</p>
+        <div class="qty-box">
+          <button type="button" class="minus" disabled>−</button>
+          <span class="qty-num">0</span>
+          <button type="button" class="plus">+</button>
+        </div>
+      </article>
+    </section>
+
+  </main>
+
+  <!-- 3. FOOTER: Neeche ka dark section -->
+  <footer>
+    <section>
+      <h3>About</h3>
+      <ul>
+        <li><a href="#">Contact Us</a></li>
+        <li><a href="#">About Us</a></li>
+      </ul>
+    </section>
+
+    <section>
+      <h3>Help</h3>
+      <ul>
+        <li><a href="#">Payments</a></li>
+        <li><a href="#">Shipping</a></li>
+        <li><a href="#">Returns</a></li>
+      </ul>
+    </section>
+
+    <p  >&copy; 2026 MyKart. Learning Project.</p>
+  </footer>
+
+  <!-- Ek hi View Cart Panel (saare added items ki list yahan dikhegi) -->
+  <section id="quick-cart-panel" aria-label="View Cart - Added items" hidden>
+    <div class="qcp-header">
+      <h3 id="qcp-title">🛒 View Cart (0)</h3>
+      <div class="qcp-header-actions">
+        <button type="button" id="qcp-clear-btn" class="qcp-link-btn">Clear</button>
+        <button type="button" id="qcp-close-btn" class="qcp-close-btn" aria-label="Close View Cart">&times;</button>
+      </div>
+    </div>
+    <ul id="qcp-items"></ul>
+    <div class="qcp-footer">
+      <div class="qcp-total-row">
+        <span>Total Amount</span>
+        <strong id="qcp-total">₹0</strong>
+      </div>
+      <p id="qcp-error" class="order-error" role="alert" hidden></p>
+      <div class="qcp-actions">
+        <a href="cart.html" class="btn-secondary qcp-btn">Add Address / Full Cart</a>
+        <button type="button" id="qcp-whatsapp-btn" class="btn-whatsapp qcp-btn">Order on WhatsApp</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- Single Sticky Bottom View Cart Bar -->
+  <div id="floating-cart-bar" hidden>
+    <button type="button" id="fcb-toggle" class="fcb-main-btn" aria-expanded="false" aria-controls="quick-cart-panel">
+      <span class="fcb-info">
+        <strong id="fcb-count">0 items</strong>
+        <span id="fcb-total">₹0</span>
+      </span>
+      <span id="fcb-list-label" class="fcb-cta">View Cart ▲</span>
+    </button>
+  </div>
+
+  <!-- JS file jodne ke liye (defer = HTML load hone ke baad chalegi) -->
+  <script src="script.js?v=4" defer></script>
+</body>
+</html>

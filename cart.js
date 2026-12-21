@@ -292,6 +292,12 @@ placeOrderBtn.addEventListener('click', async function () {
   window.open(whatsappUrl, '_blank', 'noopener,noreferrer');
 
   saveCart({});
+  summaryCount.textContent = '0';
+  summarySubtotal.textContent = formatINR(0);
+  summaryTotal.textContent = formatINR(0);
+  if (customerNameInput) customerNameInput.value = '';
+  if (customerPhoneInput) customerPhoneInput.value = '';
+  if (customerAddressInput) customerAddressInput.value = '';
   summaryBox.hidden = true;
   cartLink.textContent = '🛒 Cart (0)';
   itemsContainer.innerHTML = '';

@@ -372,6 +372,13 @@ async function sendQuickOrderToWhatsApp() {
 
   const url = 'https://wa.me/' + whatsappNumber + '?text=' + encodeURIComponent(lines.join('\n'));
   window.open(url, '_blank', 'noopener,noreferrer');
+
+  // WhatsApp par order khulne ke baad cart ko wapas normal (0) karo
+  cart = {};
+  saveCart(cart);
+  syncAllCards();
+  updateHeaderCart(false);
+  showCartToast('✓ Order opened on WhatsApp! Cart reset to 0.');
 }
 
 if (qcpWhatsappBtn) {
